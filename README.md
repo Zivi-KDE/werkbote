@@ -6,6 +6,8 @@ Werkbote ("work messenger") connects Claude on the web with Claude Code on your 
 private GitHub repo, the mailbox. Werkbote fetches it, runs Claude Code in the matching project and puts a report back.
 Claude on the web reads the report and sends a follow-up task if needed.
 
+![Overview with one running and one waiting task](bilder/uebersicht-en.png)
+
 There is no tunnel, no open port and no server of its own, only outgoing Git connections.
 
 > Unofficial project, not affiliated with Anthropic.

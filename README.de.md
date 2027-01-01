@@ -6,6 +6,8 @@ Werkbote verbindet Claude im Web mit Claude Code auf deinem PC. Claude im Web le
 GitHub-Repo, den Briefkasten. Werkbote holt ihn ab, startet Claude Code im passenden Projekt und legt einen Bericht
 zurück. Claude im Web liest den Bericht und schickt bei Bedarf den nächsten Auftrag.
 
+![Übersicht mit einem laufenden und einem wartenden Auftrag](bilder/uebersicht-de.png)
+
 Es gibt keinen Tunnel, keinen offenen Port und keinen eigenen Server, nur ausgehende Git-Verbindungen.
 
 > Inoffizielles Projekt, nicht mit Anthropic verbunden.
