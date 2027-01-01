@@ -1,0 +1,505 @@
+# English. This is also the fallback for texts that are missing in another language.
+# Keep the {placeholders} exactly as they are.
+
+# --- Words, answers and formats ---
+ja = "yes"
+nein = "no"
+ausblenden = "hide"
+automatisch = "automatic"
+nachfragen = "ask"
+standard = "default"
+standardmodell = "the default model"
+hinweis_gross = "NOTE:"
+zeitformat = "%Y-%m-%d %H:%M"
+status_wartet_auf_freigabe = "waiting for approval"
+status_in_warteschlange = "queued"
+status_laeuft = "running"
+status_wartet_auf_kontingent = "waiting for quota"
+status_fertig = "done"
+status_fehler = "failed"
+status_abgelehnt = "rejected"
+status_unterbrochen = "interrupted"
+
+# --- Texts ---
+unerwarteter_fehler = "Unexpected error in Werkbote: {art}: {fehler}"
+auftrag_status = "Task {nr}: {status}"
+werkbote_laeuft_schon_ausgabe = "Werkbote is already running. Here is its output. Ctrl+C only closes this view."
+auftrag_schon_beendet = "Task {nr} has already ended ({status})."
+auftrag_wartet_nicht = "Task {nr} isn't waiting for you. Its status is: {status}"
+auftrag_nichts_zu_uebernehmen = "Task {nr} has nothing to take over. Its status is: {status}"
+auftrag_noch_nicht_beendet = "Task {nr} hasn't ended yet ({status}). Stop it with: werkbote stop {nr}"
+werkbote_wartet_auf_auftraege = "Werkbote is waiting for tasks, at most {gleichzeitig} at once. Quit with Ctrl+C.\nIn a second window, 'werkbote' shows the overview."
+von_hand = "continued by hand"
+enter_uebersicht = "Enter shows the overview again, x quits"
+befehl_geht_nicht_bitte_einen = "The command {befehl} can't be used. Please enter a simple command without brackets, commas or special shell characters. For anything longer, create a script in the project."
+gleichzeitig_muss_mindestens_sein = "gleichzeitig (tasks at once) must be at least 1."
+die_sprache_gibt_es_nicht = "There is no language {sprache}. Available: {verfuegbar}"
+unbekannte_einstellung = "Unknown setting {wo}.{schluessel}"
+einstellung_hat_einen_ungueltigen_wert = "The setting {wo}.{schluessel} has an invalid value: {wert}"
+in_fehlt_eine_angabe = "Something is missing in {wo}: {fehler}"
+werkbote_ist_noch_nicht_eingerichtet = "Werkbote isn't set up yet. Run: werkbote init"
+ungueltiger_kontoname = "Invalid account name: {name}"
+konto_der_ordner_muss_ein = "Account {name}: the folder must be a full path."
+ungueltiger_profilname = "Invalid profile name: {name}"
+profil_modus_wird_nicht_unterstuetzt = "Profile {name}: mode {modus} isn't supported. Available: {modi}."
+ungueltiger_projektname = "Invalid project name: {name}"
+projekt_betrieb_muss_automatisch_oder = "Project {name}: betrieb must be 'automatisch' (automatic) or 'nachfragen' (ask)."
+projekt_gleichzeitig_muss_mindestens_sein = "Project {name}: gleichzeitig (tasks at once) must be at least 1."
+projekt_das_konto_ist_nicht = "Project {name}: the account {konto} isn't set up. Set it up with: werkbote account add {konto}"
+projekt_ungueltiger_modellname = "Project {name}: invalid model name {modell}"
+profil_eine_freigabe_fuer_alle = "Profile {name}: allowing all commands ({regel}) isn't supported."
+einstellungen_von_werkbote_von_hand = "Werkbote settings. You can edit this file by hand; comments are lost when Werkbote changes it."
+ist_fehlerhaft = "{konfig_datei} is broken: {fehler}"
+fehler = "error {returncode}"
+git_hat_nach_sekunden_nicht = "git {wert} didn't answer within {zeit} seconds."
+git_liess_sich_nicht_starten = "git {wert} couldn't be started: {fehler}"
+der_auftrag_ist_groesser_als = "The task is larger than {max_bytes} KB."
+der_kopf_fehlt_ein_auftrag = "The header is missing. A task starts with +++, then TOML fields, then +++ again."
+unbekannte_felder_erlaubt_sind = "Unknown fields: {unbekannt}. Allowed: {felder}."
+es_fehlen_felder = "Missing fields: {fehlend}."
+diese_felder_muessen_text_in = "These fields must be text in quotation marks: {falsch}."
+die_id_darf_nur_kleinbuchstaben = "The id may only contain lowercase letters, digits and hyphens, and must match the file name."
+fortsetzung_von_ist_keine_gueltige = "fortsetzung_von isn't a valid earlier id."
+der_titel_muss_eine_einzelne = "The title must be a single line of at most 200 ordinary characters."
+der_auftragstext_ist_leer = "The task text is empty."
+der_auftrag_ist_kein_gueltiger = "The task isn't valid UTF-8 text."
+der_kopf_ist_kein_gueltiges = "The header isn't valid TOML: {fehler}"
+der_git_verweis_im_arbeitsordner = "The Git link in the work folder has changed. Stopped for safety."
+im_arbeitsordner_ist_nicht_der = "The branch {branch} isn't active in the work folder."
+im_arbeitsordner_liegt_ein_fremdes = "There is a foreign Git repo in the work folder ({fremd}). The changes were not committed."
+der_arbeitsordner_existiert_schon = "The work folder {pfad} already exists."
+ignoriert_weil_name_oder_dateiart = "Ignored, because the name or file type isn't allowed: {name}"
+hochladen_klappt_gerade_nicht_ich = "Uploading doesn't work right now, I'll keep trying. ({fehler})"
+bwrap_startet_nicht = "bwrap doesn't start: {stderr}"
+fehlt = "{programm} is missing"
+bwrap_startet_nicht_2 = "bwrap doesn't start: {fehler}"
+claude_code_liess_sich_nicht = "Claude Code couldn't be started: {fehler}"
+claude_code_endete_ohne_ergebnis = "Claude Code ended without a result (exit code {returncode}). {stderr}"
+claude_ist_gerade_nicht_erreichbar = "… Claude can't be reached right now, trying again"
+zeitlimit_von_minuten_erreicht = "Time limit of {zeitlimit} minutes reached."
+claude_code_meldet_einen_fehler = "Claude Code reports an error (exit code {returncode}). {stderr}"
+claude_code_hat_sich_nach = "Claude Code didn't quit after the result."
+werkbote_holt_auftraege_ab_und = "Werkbote fetches tasks and starts Claude Code"
+systemctl_fehlt = "systemctl is missing"
+systemctl_meldet_einen_fehler = "systemctl reports an error."
+diese_id_kam_noch_einmal = "This id arrived again with different content. The other content was not run. Please use a new id."
+keine = "None."
+abgelehnt = "Rejected: {id} – {grund}"
+bericht_nummer_status_grund = "# Report: {id}\n\n- Number: {nr}\n- Status: `{abgelehnt}`\n\n## Reason\n\n{grund}"
+auftrag_abgelehnt = "Task {nr} rejected"
+angenommen = "Accepted: {projekt} – {titel}"
+achtung_kam_noch_einmal_mit = "Warning: {id} arrived again with different content. It won't be run."
+doppelte_auftrags_id = "Duplicate task id"
+fuer_dieses_projekt_ist_nachfragen = "This project is set to 'ask'."
+das_profil_ist_in_diesem = "The profile {profil} isn't allowed to run automatically in this project."
+mehr_als_fortsetzungen_in_folge = "More than {max_fortsetzungen} follow-ups in a row."
+das_tageslimit_von_auftraegen_ist = "The daily limit of {tageslimit} tasks is reached."
+pruefen_mit_werkbote_doctor = "Check with: werkbote doctor"
+ansehen_und_entscheiden_werkbote_ja = "Look at it and decide: werkbote yes {nr}"
+wartet_auf_dich = "Waiting for you: {projekt} – {titel}\n{grund}\n{hilfe}"
+auftrag_wartet_auf_dich = "Task {nr} is waiting for you"
+werkbote_wurde_beendet = "Werkbote was closed."
+mit_werkbote_stopp_angehalten = "Stopped with 'werkbote stop'."
+bericht = "# Report: {id}"
+nummer_auftrag_status_projekt_profil = "- Number: {nr}\n- Task: `{id}`\n- Status: `{status}`\n- Project: {projekt}\n- Profile: {profil}\n- Duration: {dauer} min {dauer2} s\n- Branch (local only): `{branch}`"
+diese_id_kommt_mit_verschiedenen = "This id exists with different contents. Please write a new task with a new id."
+das_projekt_ist_nicht_freigegeben = "This project isn't enabled. Valid names are in projekte.json."
+unbekanntes_profil_moeglich = "Unknown profile. Available: {profile}."
+der_projektordner_ist_auf_diesem = "The project folder isn't available on this computer right now."
+der_auftrag_in_fortsetzung_von = "The task in fortsetzung_von was never run here."
+der_auftrag_in_fortsetzung_von_2 = "The task in fortsetzung_von belongs to another project."
+die_freigabe_wurde_lokal_verweigert = "The approval was refused locally."
+die_sandbox_steht_nicht_zur = "The sandbox isn't available ({fehlt}). The profile {profil} is locked."
+anthropic_api_key_ist_gesetzt = "ANTHROPIC_API_KEY is set. This run can cause API costs."
+moegliche_api_kosten = "Possible API costs"
+das_claude_kontingent_ist_aufgebraucht = "The Claude quota is used up. It continues by itself from {kontingent_bis} (local time of the PC: {kontingent_bis2})."
+das_claude_kontingent_ist_aufgebraucht_2 = "The Claude quota is used up. No reset time is known. Continue with: werkbote yes {nr}"
+gekuerzt = "shortened"
+werkbote_wurde_waehrend_des_auftrags = "Werkbote was closed while the task was running."
+wurde_schon_frueher_bearbeitet = "Was already handled earlier."
+der_gespeicherte_auftragstext_fehlt_oder = "The stored task text is missing or was changed."
+das_claude_konto_dieses_auftrags = "The Claude account of this task is no longer set up here."
+geht_weiter = "(continuing)"
+im_projektordner_gibt_es_aenderungen = "The project folder has uncommitted changes. They aren't part of this run."
+zusammenfassung_von_claude_code = "Summary by Claude Code"
+rueckfragen = "Questions"
+geaenderte_dateien = "Changed files"
+aenderungen_ansehen_und_uebernehmen_werkbote = "Review and take over the changes: werkbote take {nr}"
+warnung = "WARNING:"
+grund = "Reason"
+verweigerte_aktionen = "Denied actions"
+angehalten_weiter_mit_werkbote_weiter = "Paused. Continue with: werkbote resume"
+es_geht_weiter = "Continuing."
+hinweis = "Note:"
+hinweise = "Notes"
+einstellungen_fehlerhaft_neue_auftraege_bleiben = "The settings are broken, new tasks are left waiting: {fehler}"
+briefkasten_nicht_erreichbar_neuer_versuch = "The mailbox can't be reached, next attempt in {warten} seconds. ({fehler})"
+hilft_das_nicht_weiter_werkbote = "{text}\nIf that doesn't help: werkbote doctor"
+willkommen_bei_werkbote_die_einrichtung = "Welcome to Werkbote. Setup has three steps."
+schritt_von_der_briefkasten_ein = "Step 1 of 3: the mailbox, a PRIVATE Git repo. You can create it at https://github.com/new"
+adresse_z_b_https_github = "Address, e.g. https://github.com/name/werkbote-post"
+schritt_von_claude_code = "Step 2 of 3: Claude Code"
+gefunden = "Found: {claude}"
+schritt_von_verbindung_testen_und = "Step 3 of 3: test the connection and upload the guide"
+fertig_einstellungen = "Done. Settings: {konfig_datei}"
+so_geht_es_weiter_in = "What to do next:\n  1. Change to your project folder, then: werkbote project add\n  2. werkbote\n  3. Tell Claude on the web: Read GUIDE_FOR_CLAUDE.md in the repo and work with it."
+kurzer_name_fuer_dieses_projekt = "Short name for this project"
+beschreibung_in_einem_satz_sieht = "Description in one sentence (Claude on the web sees it)"
+welche_test_und_build_befehle = "Which test and build commands may Claude Code run in the profile 'bauen' (build)? One per line.\nEnter takes the suggestion in brackets. Without a suggestion, Enter ends the list, and so does a minus (-).\nThey run in a sandbox: no internet, writing only in the task's work folder."
+wie_sollen_auftraege_fuer_dieses = "How should tasks for this project start?\n\n  ask        You see every task and approve it yourself.\n  automatic  Tasks start at once, without you seeing them.\n\nThe risk of automatic: anyone who can write to your mailbox can trigger work here. That includes Claude on the\nweb being misled by someone else's text. Claude Code can then change files in the work folder, run your commands\nand write project contents into the report. Nothing reaches your normal project folder until you confirm\n'werkbote take'. Check the diff there."
+gespeichert_hoechstens_auftraege_pro_tag = "Saved: {name} ({art}, at most {tageslimit} tasks per day)"
+nutzt_ab_dem_naechsten_auftrag = "From the next task on, {name} uses: {standardmodell}"
+nutzt_fuer_neue_auftraege_das = "For new tasks, {name} uses the account: {standard}. Follow-ups stay with the account of the first task."
+gleichzeitig_insgesamt_hoechstens_gleichzeitig_in = "{name}: {gleichzeitig} at once, at most {gleichzeitig2} in total (gleichzeitig = … in {konfig_datei})"
+konto_ist_eingerichtet_einem_projekt = "The account {name} is set up. Assign it to a project with: werkbote project account <project> {name}"
+das_passt_auf_mehrere_auftraege = "This matches several tasks."
+welche_nummer_enter_bricht_ab = "Which number? Enter cancels"
+nichts_geaendert = "Nothing changed."
+mehrere_auftraege = "Several tasks {was}:"
+gerade_eben = "just now"
+ist_angehalten = "is paused"
+laeuft_gerade = "Running now"
+wartet_auf_dich_2 = "Waiting for you"
+wartet_auf_kontingent = "Waiting for quota"
+in_der_warteschlange = "Queued"
+fertig_aenderungen_noch_nicht_uebernommen = "Done, changes not taken over yet"
+zuletzt_beendet = "Recently ended"
+auftrag_projekt_profil_titel_id = "{wert}\nTask {nr}\nProject: {projekt} ({pfad})\nProfile: {profil}\nTitle:   {titel}\nid:      {id}"
+werkbote_laeuft_gerade_nicht_starten = "Werkbote isn't running right now. Start it with: werkbote"
+der_sich_stoppen_laesst = "that can be stopped"
+auftrag_wird_gestoppt_die_anderen = "Task {nr} is being stopped. The others keep running.{wann}"
+werkbote_nimmt_wieder_auftraege_an = "Werkbote accepts tasks again. Stopped tasks don't restart by themselves.{wann}"
+der_einen_bericht_hat = "with a report"
+der_auf_dich_wartet = "waiting for you"
+auftrag_ist_freigegeben = "Task {nr} is approved.{wann}"
+auftrag_wird_nicht_ausgefuehrt = "Task {nr} won't be run.{wann}"
+der_neue_aenderungen_hat = "with new changes"
+uebernommen = "Taken over."
+der_sich_als_sitzung_oeffnen = "that can be opened as a session"
+sprache = "Language: {aktiv}"
+claude_code_noetig_oder_neuer = "Claude Code {text} (needed: 2.1.259 or newer)"
+github_ist_gerade_nicht_erreichbar = "GitHub can't be reached right now. Check your internet connection and try again."
+die_anmeldung_bei_github_klappt = "Signing in to GitHub doesn't work. Sign in again with: gh auth login"
+das_repo_wurde_nicht_gefunden = "The repo wasn't found. Check the address with: werkbote init"
+git_kennt_deinen_namen_noch = "Git doesn't know your name yet. Set it with: git config --global user.name \"Your Name\" and git config --global user.email \"you@address\""
+dieser_ordner_ist_kein_git = "This folder is no longer a Git repo. Check with: werkbote doctor"
+genaue_meldung = "{erklaerung}\n(Exact message: {text})"
+der_briefkasten_ist_oeffentlich_jeder = "The mailbox is PUBLIC. Anyone could read your reports. Make the repo private and start again."
+ohne_adresse_geht_es_nicht = "Setup can't continue without an address."
+in_der_adresse_steht_ein = "The address contains a password or token. Please enter it without credentials."
+geprueft_das_repo_ist_privat = "Checked: the repo is private."
+claude_code_wurde_nicht_gefunden = "Claude Code wasn't found. Instructions: https://code.claude.com/docs"
+das_repo_hat_noch_keinen = "The repo has no commit yet. {dateien} files would be added:"
+erster_stand = "Initial commit"
+ist_kein_ordner = "{pfad} isn't a folder."
+bitte_einen_einzelnen_projektordner_angeben = "Please give a single project folder, not your whole home folder."
+der_name_darf_nur_kleinbuchstaben = "The name may only contain lowercase letters, digits and hyphens."
+mit_welchem_claude_konto_soll = "Which Claude account should this project always use?"
+noch_keine_projekte_in_den = "No projects yet. Change to the project folder, then: werkbote project add"
+konto_modell_gleichzeitig_pro_tag = "Account: {standard} | Model: {standard2} | at once: {gleichzeitig} | per day: {tageslimit}"
+das_projekt_gibt_es_nicht = "There is no project {name}. Overview: werkbote project list"
+aendern_mit_werkbote_projekt_modell = "{name}: {standard}\nChange it with: werkbote project model {name} opus (or: {standard2})"
+so_heisst_kein_modell_beispiele = "That isn't a model name. Examples: opus, sonnet, haiku or a full model ID."
+das_konto_gibt_es_nicht = "There is no account {wert}. Set it up with: werkbote account add {wert}"
+aendern_mit_werkbote_projekt_konto = "{name}: {standard}\nChange it with: werkbote project account {name} <account>"
+der_name_darf_nur_kleinbuchstaben_2 = "The name may only contain lowercase letters, digits and hyphens, and can't be '{standard}'."
+das_konto_gibt_es_schon = "The account {name} already exists: {ordner}"
+dieses_konto_ist_schon_angemeldet = "This account is already signed in."
+jetzt_startet_die_normale_anmeldung = "Claude Code's normal sign-in starts now. Make sure to pick the right account in the browser.\nWerkbote neither sees nor stores your credentials."
+angemeldet = "signed in"
+nicht_angemeldet = "NOT signed in"
+keine_2 = "none"
+ordner_projekte = "{name}: {lage}\n  Folder: {claude}\n  Projects: {liste}"
+den_auftrag_gibt_es_hier = "There is no task {angabe} here. All tasks: werkbote status"
+bitte_die_nummer_mit_angeben = "Please add the number."
+gerade_gibt_es_keinen_auftrag = "There is no task {was} right now. Overview: werkbote"
+seit_min = "for {minuten} min"
+seit_stunden = "for {minuten} hours"
+laeuft = "is running"
+laeuft_nicht = "is NOT running"
+ziffer_eingeben_enter_beendet = "Enter a number, Enter alone quits"
+setzt_fort = "Continues: {fortsetzung_von}"
+freigabe_noetig = "Approval needed: {grund}"
+werkbote_laeuft_schon_zusehen_mit = "Werkbote is already running. Watch it with: werkbote start"
+werkbote_beendet = "Werkbote closed."
+alles_angehalten_laufende_auftraege_werden = "Everything is paused. Running tasks are being stopped, new ones aren't accepted. Continue with: werkbote resume"
+der_dienst_liess_sich_nicht = "The service couldn't be switched: {fehler}"
+der_dienst_laeuft_und_startet = "The service is running and will start at login. Turn it off with: werkbote service off"
+der_dienst_ist_aus = "The service is off."
+noch_keine_auftraege = "No tasks yet."
+auftrag_macht_weiter_mit_demselben = "Task {nr} continues, with the same account.{wann}"
+eine_freigabe_hilft_hier_nicht = "{grund}\nAn approval doesn't help here. Check with: werkbote doctor"
+der_auftragstext_ist_noch_nicht = "The task text isn't here yet. Start Werkbote and try again."
+das_projekt_ist_nicht_mehr = "The project is no longer enabled. Enable it with: werkbote project add"
+diesen_auftrag_ausfuehren = "Run this task?"
+nichts_entschieden_ablehnen_mit_werkbote = "Nothing decided. Reject it with: werkbote no {nr}"
+auf_diesem_branch_arbeitet_gerade = "A task is working on this branch right now. Wait until it's done or stop it with: werkbote stop <nr>"
+der_arbeitsordner_wird_gerade_benutzt = "The work folder is in use, for example by 'werkbote open' in another window."
+das_projekt_ist_nicht_mehr_2 = "The project is no longer registered. Register it with: werkbote project add"
+im_projekt_ist_kein_branch = "No branch is active in the project. Switch to your branch first, e.g. with: git switch main"
+keine_aenderungen_die_nicht_schon = "There are no changes that haven't been taken over already."
+wird_nicht_mehr_angeboten_uebernehmen = "It won't be offered any more. You can still take it over with: werkbote take {nr}"
+zu_auftrag_gibt_es_keine = "There is no session for task {nr}."
+das_konto_dieses_auftrags_ist = "This task's account {konto} is no longer set up. Set it up with: werkbote account add {konto}"
+du_oeffnest_auftrag_als_normale = "You are opening task {nr} as a normal Claude Code session.\nFolder:  {ordner}\nAccount: {standard}\n\nThese Werkbote protections do NOT apply in it:\n  - No sandbox: commands have internet access and can write wherever you can.\n  - No fixed command list: Claude Code asks you itself. Read carefully what you allow.\n  - Your MCP servers and the project's own hooks and settings are active again.\n  - No time limit, no daily limit, no report to Claude on the web."
+sprache_eingestellt_aendern_mit_werkbote = "Language: {aktiv} (setting: {eingestellt})\nChange it with: werkbote language {moeglich}"
+die_sprache_gibt_es_nicht_2 = "There is no language {wert}. Available: {moeglich}"
+git_fehlt = "Git is missing"
+einstellungen = "Settings: {konfig_datei}"
+claude_code_ist_angemeldet = "Claude Code is signed in"
+claude_code_ist_nicht_angemeldet = "Claude Code isn't signed in yet. Run 'claude' once and sign in, otherwise tasks will fail."
+kein_api_key_gesetzt_es = "No API key is set, your subscription is used"
+sandbox_profile_mit_befehlen_sind = "Sandbox: {fehlt}. Profiles with commands are locked."
+sandbox_startet = "The sandbox starts"
+ob_der_briefkasten_privat_ist = "Can't check whether the mailbox is private"
+briefkasten_ist_lesbar_und_der = "The mailbox can be read and push access answers"
+noch_kein_projekt_freigegeben_werkbote = "No project enabled yet: werkbote project add"
+alles_in_ordnung = "Everything is fine."
+bitte_die_punkte_mit_beheben = "Please fix the points marked ✗."
+das_habe_ich_nicht_verstanden = "I didn't understand that: werkbote {argv}\nAll commands: werkbote help"
+ich_kann_nicht_pruefen_ob = "I can't check whether this repo is private. Are you sure it is private?"
+bitte_erst_sicherstellen_dass_das = "Please make sure first that the repo is private."
+im_postausgang_liegen_noch_dateien = "The outbox {ausgang} still holds files for the old mailbox. Please save or remove them first."
+ist_noch_kein_git_repo = "{pfad} isn't a Git repo yet. Should I create one?"
+ohne_git_repo_kann_werkbote = "Werkbote can't work there without a Git repo."
+diesen_ersten_commit_anlegen_pruefe = "Create this first commit? Check that it contains no secrets"
+lege_erst_selbst_einen_commit = "Create a commit yourself first, then run again: werkbote project add"
+gibt_es_schon_ueberschreiben = "{name} already exists ({pfad}). Overwrite it?"
+befehl = "Command {befehle}"
+welche_profile_duerfen_automatisch_laufen = "Which profiles may run automatically"
+kein_gueltiges_profil_genannt_deshalb = "No valid profile given, so the setting is: ask."
+konto = "Account ({konten})"
+die_projektliste_ist_noch_nicht = "The project list isn't in the mailbox yet, Werkbote will upload it later. {einfach}"
+befehle = "Commands: {befehle}"
+bitte_eine_zahl_von_bis = "Please enter a number from 1 to 10."
+den_ordner_gibt_es_nicht = "The folder {ordner} doesn't exist."
+dieser_ordner_gehoert_schon_zu = "This folder already belongs to another account."
+in_gibt_es_schon_ein = "{da} already has a signed-in Claude account. Should '{name}' be this account?"
+die_anmeldung_wurde_nicht_abgeschlossen = "The sign-in wasn't completed. Try again with: werkbote account add {name}"
+als_dienst = "(as a service)"
+werkbote_ist_noch_nicht_eingerichtet_2 = "Werkbote isn't set up yet. Run in a terminal: werkbote"
+alle_befehle_werkbote_hilfe = "All commands: werkbote help"
+diese_ziffer_gibt_es_nicht = "That number isn't in the menu."
+hinweis_im_projektordner_gibt_es = "NOTE: The project folder has uncommitted changes. The task doesn't see them."
+es_gibt_noch_keine_ausgabe = "There is no output yet."
+werkbote_laeuft_gerade_in_einem = "Werkbote is running in another window. Close it there first with Ctrl+C."
+tipp_bitte_claude_im_web = "Tip: ask Claude on the web for a new task based on the current state, or look for yourself with: werkbote open {nr}"
+achtung_diese_dateien_koennen_spaeter = "WARNING: These files can later start programs by themselves. Look at them closely:\n"
+auftrag_in_uebernehmen = "Take task {nr} over into '{ziel}'? ({ja}/{nein}/{ausblenden})"
+das_uebernehmen_ging_nicht_dein = "Taking it over didn't work, your project is unchanged."
+der_arbeitsordner_bleibt_liegen = "The work folder stays in place: {ordner}"
+sitzung_oeffnen = "Open the session?"
+es_gibt_neue_aenderungen_fuer = "There are new changes. Save them for 'werkbote take'?"
+briefkasten = "Mailbox: {fehler}"
+konto_ist_angemeldet = "Account {name} is signed in"
+konto_ist_nicht_angemeldet_anmelden = "Account {name} isn't signed in. Sign in with: CLAUDE_CONFIG_DIR={ordner} claude auth login"
+projekt = "Project {name}: {betrieb}"
+abgebrochen = "Cancelled."
+das_git_repo_beginnt_in = "The Git repo starts in {wurzel}. Enable this whole repo?"
+weiter_ab = "continues from {kontingent_bis}"
+weiter_mit_werkbote_ja = "continue with: werkbote yes {nr}"
+gib_zuerst_ein_projekt_frei = "Enable a project first."
+auftrag_ansehen_und_freigeben = "Look at a task and approve it"
+auftrag_ablehnen = "Reject a task"
+aenderungen_uebernehmen = "Take over changes"
+wieder_auftraege_annehmen = "Accept tasks again"
+werkbote_jetzt_in_diesem_fenster = "Start Werkbote now in this window"
+werkbote_dauerhaft_als_dienst_einschalten = "Turn Werkbote on permanently as a service"
+live_zusehen = "Watch live"
+einen_auftrag_stoppen = "Stop a task"
+alles_anhalten = "Pause everything"
+bericht_lesen = "Read a report"
+diesen_ordner_als_projekt_freigeben = "Enable this folder as a project"
+werkbote_ist_angehalten_weiter_mit = "Werkbote is paused. Continue with: werkbote resume"
+angehalten = "PAUSED"
+die_aenderungen_von_auftrag_passen = "The changes of task {nr} conflict with your current state. Your project is unchanged.\nAffected files:"
+speichere_sie_zuerst_mit_einem = "Commit them first, then run again: werkbote take {nr}"
+gesichert_uebernehmen_mit_werkbote_nimm = "Saved. Take it over with: werkbote take {nr}"
+die_aenderungen_liegen_weiter_in = "The changes are still in {ordner}"
+briefkasten_ist_privat = "The mailbox is private"
+briefkasten_ist_oeffentlich = "The mailbox is PUBLIC"
+projekt_2 = "Project {name}: {fehler}"
+du_hast_in_denselben_dateien = "You have uncommitted changes in the same files. Your project is unchanged.\nAffected files:"
+
+lesbar_verboten = "{ort} can't be made readable. It contains credentials, lies inside such a place or is too broad. Give a more specific folder, without wildcards."
+projekt_lesbar_verboten = "Project {name}: {ort} must not be readable. It contains credentials, lies inside such a place or is too broad."
+projekt_variable_verboten = "Project {name}: the environment variable {variable} can't be passed on."
+zustand_beschaedigt = "The stored data of this task was damaged. It won't start again."
+dateien_beschaedigt = "Damaged files were set aside: {dateien}. They are in {ordner}. Affected tasks won't start again."
+unerwarteter_fehler_weiter = "Unexpected error: {fehler}. Werkbote keeps running and tries again."
+ergebnis_nicht_gespeichert = "The result couldn't be saved, for example because the disk was full."
+freigabe_unlesbar = "Your stored decision is damaged. Please decide again."
+briefkasten_wurde_oeffentlich = "The mailbox is now PUBLIC. Werkbote uploads nothing more and accepts no more tasks. Make the repo private again on GitHub, then it continues by itself."
+briefkasten_wieder_privat = "The mailbox is private again. Continuing."
+nimm_unfertig = "WARNING: Task {nr} did not finish cleanly. Status: {status}. The changes may be incomplete or untested."
+api_key_freigegeben = "ANTHROPIC_API_KEY is passed on for: {projekte}. API costs are possible"
+lesbar_freigeben = "{programm} is in a place that is locked for commands. May this project read {ort}? With no, a command won't find the program there."
+projekt_lesbar = "{name}: also readable: {orte}\nChange it with: werkbote project readable {name} <folder> (giving it again removes it)"
+projekt_noch_auftraege = "Project {name} still has running or waiting tasks. Wait until they are done or stop them with: werkbote stop <nr>"
+projekt_nicht_uebernommen = "These tasks in {name} have changes that haven't been taken over. They stay as branches in the project, but 'werkbote take' won't work afterwards:"
+projekt_trotzdem_weg = "Remove the project from Werkbote anyway?"
+projekt_ist_weg = "{name} is no longer in Werkbote. The project folder is untouched: {pfad}"
+konto_unbekannt = "There is no account {name}. Overview: werkbote account list"
+konto_noch_benutzt = "The account {name} is still used by: {projekte}. Assign another one first with: werkbote project account <project> <account>"
+konto_noch_auftraege = "Tasks are still waiting or running with the account {name}. Overview: werkbote"
+konto_ist_weg = "The account {name} is no longer in Werkbote. Its sign-in and folder are untouched: {ordner}\nEarlier tasks of this account can't be continued until you set it up again."
+nicht_aufgeraeumt = "{id} was not cleaned up: {grund}"
+auftrag_wird_noch_gebraucht = "Another task still builds on it."
+aenderungen_seit_bestaetigung = "Something has changed since you answered."
+projekt_nicht_gefunden_bleibt = "The project folder isn't there. The work folder stays in place: {ordner}"
+tage_ungueltig = "Please give a number, e.g. werkbote cleanup 30 for everything older than 30 days."
+nichts_aufzuraeumen = "There is nothing to clean up."
+aufraeumen_sauber = "Ended, everything is taken over or there were no changes:"
+aufraeumen_offen = "Ended, but with changes that are NOT taken over yet:"
+aufraeumen_was = "This deletes the work folders, branches, logs and reports of these tasks. Your project folders stay untouched.\nNumbers aren't reused, and deleted tasks never start again."
+aufraeumen_frage = "Clean up these {anzahl} tasks without open changes?"
+aufraeumen_frage_offen = "NOT TAKEN OVER: {auftrag}\nDelete these changes for good?"
+aufraeumen_frage_briefkasten = "Also delete the files of these tasks in the mailbox? They stay in the Git history there."
+aufgeraeumt = "Cleaned up: {anzahl} tasks."
+nicht_alles_aufgeraeumt = "Not cleaned up:"
+aufraeumen = "Clean up old tasks"
+auftrag_aufgeraeumt = "Task {angabe} has already been cleaned up."
+
+projektordner_freigeben = "Enable a project folder"
+welcher_projektordner = "Path of the project folder, e.g. ~/my-game"
+
+lauf_nicht_angemeldet = "Claude Code isn't signed in. What to do is shown by: werkbote doctor"
+
+# --- Help ---
+hilfe = """
+You only need one word: werkbote
+
+  werkbote              overview and menu
+  werkbote yes [nr]     look at a waiting task and approve it
+  werkbote no [nr]      reject a waiting task
+  werkbote take [nr]    review changes and take them over
+  werkbote stop [nr]    stop one task, without a number pause everything
+  werkbote resume       accept tasks again
+  werkbote open [nr]    open an ended task as a normal Claude Code session
+  werkbote help         this help; rare commands are in: werkbote help all
+
+Without a number, Werkbote takes the only matching task or lets you choose."""
+hilfe_alles = """
+Rare commands:
+
+  werkbote start                          run in this window or watch live
+  werkbote once                           fetch once, work through the tasks, quit
+  werkbote service on|off                 start automatically at login
+  werkbote status                         list of recent tasks
+  werkbote show [nr]                      read a report
+  werkbote doctor                         check that everything is ready
+  werkbote init                           repeat the setup
+  werkbote language en|de|auto            set the language
+  werkbote project add [folder]           enable or change a project
+  werkbote project list
+  werkbote project model <project> [x]    fixed Claude model, 'default' removes it
+  werkbote project account <project> [x]  fixed Claude account
+  werkbote project parallel <project> [number]
+  werkbote account add <name> [--folder x]  sign in to another Claude account
+  werkbote project readable <project> [folder]  let commands read a folder in your home folder
+  werkbote project remove <project>       remove from Werkbote, the folder stays
+  werkbote account list
+  werkbote account remove <name>          remove from Werkbote, the sign-in stays
+  werkbote cleanup [days]                 delete ended tasks after asking"""
+
+# --- Guide for Claude on the web, uploaded to the mailbox ---
+# @BRANCH@, @MUSTER@ and @KETTE@ are filled in by Werkbote. File names, field names and status values are part of the
+# format and must not be translated.
+anleitung_datei = "GUIDE_FOR_CLAUDE.md"
+anleitung = '''
+# Guide for Claude on the web
+
+This private repo is a mailbox. You put tasks into it. On the user's PC, the program Werkbote fetches them, runs them with
+Claude Code and puts a report back. File names, field names and status values are German and fixed: there is only one format.
+
+**Always answer the user in their own language,** no matter which language this guide or a report is written in.
+
+## What you do
+
+1. Read `projekte.json`. It lists the allowed projects (`projekte`) and profiles (`profile`). Other names are rejected.
+2. Write a task to `auftraege/<id>.md` and push it to `@BRANCH@`. If you can't, use a branch that matches one of these
+   patterns: @MUSTER@.
+3. About once a minute, fetch the latest state of `@BRANCH@` and read `status/<id>.json`. Status files and reports are always
+   on `@BRANCH@`, even if your task is on another branch.
+4. When the task has ended, read `berichte/<id>.md`. Check the summary, the diff and the denied actions.
+5. If something is missing, send a follow-up. At most @KETTE@ in a row run without approval.
+6. When the goal is reached, summarize the result for the user. Mention the command `werkbote take <nr>`, which takes the
+   changes over into their project. The number is `nr` in the status file.
+
+Ask the user in the chat about anything only they can answer. If you can't wait in your session, tell the user and read the
+report when they come back.
+
+## Task format
+
+The file `auftraege/2026-12-31-001-start-menu.md`:
+
+```
++++
+id = "2026-12-31-001-start-menu"
+projekt = "my-game"
+titel = "Add a start menu"
+profil = "bauen"
+fortsetzung_von = ""
++++
+
+## Goal
+A menu with the items "Play" and "Quit" appears at the start.
+
+## Requirements
+- Use the existing font from assets/.
+- Don't change the game physics.
+
+## Done when
+- the menu can be used with the arrow keys and Enter,
+- the existing tests pass.
+```
+
+- `id`: only lowercase letters, digits and hyphens, at most 80 characters, same as the file name without `.md`.
+- Use each `id` only once. Don't change a task you have sent, write a new one.
+- `projekt`: a name from `projekte.json`. `titel`: one line.
+- `profil`: `lesen` (read) only examines. `bauen` (build) changes files and runs the test commands the user registered.
+  The user may have added more profiles, see `projekte.json`.
+- `fortsetzung_von` (follow-up to): the `id` of an earlier task, or empty.
+- Only these five fields are allowed. Paths, commands, environment variables or Claude options in the header are rejected.
+- Write the task text in the user's language. Claude Code writes its summary in the language of the task.
+- Claude Code doesn't know your chat. Put everything it needs into the task.
+
+## Follow-ups
+
+A new task with a new `id`, the same `projekt` and `fortsetzung_von = "<id of the earlier task>"`. Claude Code then continues
+with the same conversation and on the same branch. Without `fortsetzung_von`, every task starts from the current state of the
+project and doesn't know changes that haven't been taken over.
+
+## Several tasks at once
+
+You may send independent tasks at the same time. `projekte.json` says how many run together (`gleichzeitig`); the rest wait in
+the queue. Tasks in the same project don't know each other's changes, so only send tasks together that touch different files. If
+something builds on something else, use a follow-up. It waits for its predecessor by itself, so you can send it in advance.
+
+## Status
+
+| Status | Meaning | What you do |
+|---|---|---|
+| (no file) | not fetched yet | wait; after 5 minutes, ask the user whether Werkbote is running |
+| `wartet_auf_freigabe` | the user has to approve locally | tell the user: `werkbote yes <nr>` |
+| `in_warteschlange` | accepted, starts by itself | wait |
+| `laeuft` | Claude Code is working | wait |
+| `wartet_auf_kontingent` | the user's Claude quota is used up | don't send anything new; if `kontingent_bis` (UTC) is given, it continues by itself from then on, otherwise tell the user: `werkbote yes <nr>` |
+| `fertig` | ended without errors | check the report |
+| `fehler` | failed | read the report, send a follow-up or ask the user |
+| `abgelehnt` | invalid or refused | read the reason (`grund`), write a new task with a new `id` |
+| `unterbrochen` | stopped, doesn't restart by itself | ask the user, then maybe send a follow-up |
+
+While a task is `laeuft`, `aktualisiert` (updated, UTC) is renewed about every minute. If it is older than 5 minutes, the PC is
+probably off or offline. If the status file contains a `hinweis` (note), read it.
+
+Most status files contain `nr`, the short number on the user's PC. Always give the user this number, not the long `id`. Other
+commands for them: `werkbote` shows the overview, `werkbote stop <nr>` stops a task. All commands also exist in German.
+
+## Rules
+
+- `aufgeraeumt.json` lists tasks the user has deleted. Don't use their `id` again.
+- You only write to `auftraege/`. Werkbote writes everything else.
+- No passwords, tokens or keys in tasks.
+- This repo must stay private.
+'''

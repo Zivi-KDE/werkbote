@@ -1,0 +1,504 @@
+# Deutsch. Fehlt hier ein Text, erscheint der englische aus en.toml.
+# {Platzhalter} genau so stehen lassen.
+
+# --- Wörter, Antworten und Formate ---
+ja = "ja"
+nein = "nein"
+ausblenden = "ausblenden"
+automatisch = "automatisch"
+nachfragen = "nachfragen"
+standard = "standard"
+standardmodell = "das Standardmodell"
+hinweis_gross = "HINWEIS:"
+zeitformat = "%d.%m. %H:%M Uhr"
+status_wartet_auf_freigabe = "wartet auf Freigabe"
+status_in_warteschlange = "in der Warteschlange"
+status_laeuft = "läuft"
+status_wartet_auf_kontingent = "wartet auf Kontingent"
+status_fertig = "fertig"
+status_fehler = "fehlgeschlagen"
+status_abgelehnt = "abgelehnt"
+status_unterbrochen = "unterbrochen"
+
+# --- Texte ---
+unerwarteter_fehler = "Unerwarteter Fehler in Werkbote: {art}: {fehler}"
+auftrag_status = "Auftrag {nr}: {status}"
+werkbote_laeuft_schon_ausgabe = "Werkbote läuft schon. Ich zeige dir seine Ausgabe. Strg+C beendet nur die Anzeige."
+auftrag_schon_beendet = "Auftrag {nr} ist schon beendet ({status})."
+auftrag_wartet_nicht = "Auftrag {nr} wartet nicht auf dich, sein Status ist: {status}"
+auftrag_nichts_zu_uebernehmen = "Auftrag {nr} hat nichts zum Übernehmen, sein Status ist: {status}"
+auftrag_noch_nicht_beendet = "Auftrag {nr} ist noch nicht beendet ({status}). Stoppen mit: werkbote stopp {nr}"
+werkbote_wartet_auf_auftraege = "Werkbote wartet auf Aufträge, höchstens {gleichzeitig} gleichzeitig. Beenden mit Strg+C.\nIn einem zweiten Fenster zeigt 'werkbote' die Übersicht."
+von_hand = "von Hand weitergearbeitet"
+enter_uebersicht = "Enter zeigt wieder die Übersicht, x beendet"
+befehl_geht_nicht_bitte_einen = "Befehl {befehl} geht nicht. Bitte einen einfachen Befehl ohne Klammern, Kommas und Shell-Sonderzeichen eintragen. Für Längeres ein Skript im Projekt anlegen."
+gleichzeitig_muss_mindestens_sein = "gleichzeitig muss mindestens 1 sein."
+die_sprache_gibt_es_nicht = "Die Sprache {sprache} gibt es nicht. Möglich: {verfuegbar}"
+unbekannte_einstellung = "Unbekannte Einstellung {wo}.{schluessel}"
+einstellung_hat_einen_ungueltigen_wert = "Einstellung {wo}.{schluessel} hat einen ungültigen Wert: {wert}"
+in_fehlt_eine_angabe = "In {wo} fehlt eine Angabe: {fehler}"
+werkbote_ist_noch_nicht_eingerichtet = "Werkbote ist noch nicht eingerichtet. Starte: werkbote init"
+ist_fehlerhaft = "{konfig_datei} ist fehlerhaft: {fehler}"
+ungueltiger_kontoname = "Ungültiger Kontoname: {name}"
+konto_der_ordner_muss_ein = "Konto {name}: Der Ordner muss ein vollständiger Pfad sein."
+ungueltiger_profilname = "Ungültiger Profilname: {name}"
+profil_modus_wird_nicht_unterstuetzt = "Profil {name}: Modus {modus} wird nicht unterstützt. Möglich: {modi}."
+ungueltiger_projektname = "Ungültiger Projektname: {name}"
+projekt_betrieb_muss_automatisch_oder = "Projekt {name}: betrieb muss 'automatisch' oder 'nachfragen' sein."
+projekt_gleichzeitig_muss_mindestens_sein = "Projekt {name}: gleichzeitig muss mindestens 1 sein."
+projekt_das_konto_ist_nicht = "Projekt {name}: Das Konto {konto} ist nicht eingerichtet. Einrichten mit: werkbote konto add {konto}"
+projekt_ungueltiger_modellname = "Projekt {name}: Ungültiger Modellname {modell}"
+profil_eine_freigabe_fuer_alle = "Profil {name}: Eine Freigabe für alle Befehle ({regel}) wird nicht unterstützt."
+einstellungen_von_werkbote_von_hand = "Einstellungen von Werkbote. Von Hand änderbar; Kommentare gehen bei Änderungen durch Werkbote verloren."
+fehler = "Fehler {returncode}"
+git_hat_nach_sekunden_nicht = "git {wert} hat nach {zeit} Sekunden nicht geantwortet."
+git_liess_sich_nicht_starten = "git {wert} ließ sich nicht starten: {fehler}"
+der_auftrag_ist_groesser_als = "Der Auftrag ist größer als {max_bytes} KB."
+der_kopf_fehlt_ein_auftrag = "Der Kopf fehlt. Ein Auftrag beginnt mit +++, dann TOML-Felder, dann wieder +++."
+unbekannte_felder_erlaubt_sind = "Unbekannte Felder: {unbekannt}. Erlaubt sind: {felder}."
+es_fehlen_felder = "Es fehlen Felder: {fehlend}."
+diese_felder_muessen_text_in = "Diese Felder müssen Text in Anführungszeichen sein: {falsch}."
+die_id_darf_nur_kleinbuchstaben = "Die id darf nur Kleinbuchstaben, Ziffern und Bindestriche enthalten und muss dem Dateinamen entsprechen."
+fortsetzung_von_ist_keine_gueltige = "fortsetzung_von ist keine gültige frühere id."
+der_titel_muss_eine_einzelne = "Der Titel muss eine einzelne Zeile mit höchstens 200 normalen Zeichen sein."
+der_auftragstext_ist_leer = "Der Auftragstext ist leer."
+der_auftrag_ist_kein_gueltiger = "Der Auftrag ist kein gültiger UTF-8-Text."
+der_kopf_ist_kein_gueltiges = "Der Kopf ist kein gültiges TOML: {fehler}"
+der_git_verweis_im_arbeitsordner = "Der Git-Verweis im Arbeitsordner stimmt nicht mehr. Aus Sicherheitsgründen abgebrochen."
+im_arbeitsordner_ist_nicht_der = "Im Arbeitsordner ist nicht der Branch {branch} aktiv."
+im_arbeitsordner_liegt_ein_fremdes = "Im Arbeitsordner liegt ein fremdes Git-Repo ({fremd}). Die Änderungen wurden nicht committet."
+der_arbeitsordner_existiert_schon = "Der Arbeitsordner {pfad} existiert schon."
+ignoriert_weil_name_oder_dateiart = "Ignoriert, weil Name oder Dateiart nicht erlaubt ist: {name}"
+hochladen_klappt_gerade_nicht_ich = "Hochladen klappt gerade nicht, ich versuche es weiter. ({fehler})"
+bwrap_startet_nicht = "bwrap startet nicht: {stderr}"
+fehlt = "{programm} fehlt"
+bwrap_startet_nicht_2 = "bwrap startet nicht: {fehler}"
+claude_code_liess_sich_nicht = "Claude Code ließ sich nicht starten: {fehler}"
+claude_code_endete_ohne_ergebnis = "Claude Code endete ohne Ergebnis (Exit-Code {returncode}). {stderr}"
+claude_ist_gerade_nicht_erreichbar = "… Claude ist gerade nicht erreichbar, neuer Versuch"
+zeitlimit_von_minuten_erreicht = "Zeitlimit von {zeitlimit} Minuten erreicht."
+claude_code_meldet_einen_fehler = "Claude Code meldet einen Fehler (Exit-Code {returncode}). {stderr}"
+claude_code_hat_sich_nach = "Claude Code hat sich nach dem Ergebnis nicht beendet."
+werkbote_holt_auftraege_ab_und = "Werkbote holt Aufträge ab und startet Claude Code"
+systemctl_fehlt = "systemctl fehlt"
+systemctl_meldet_einen_fehler = "systemctl meldet einen Fehler."
+diese_id_kam_noch_einmal = "Diese id kam noch einmal mit anderem Inhalt an. Der andere Inhalt wurde nicht ausgeführt. Bitte eine neue id verwenden."
+keine = "Keine."
+abgelehnt = "Abgelehnt: {id} – {grund}"
+bericht_nummer_status_grund = "# Bericht: {id}\n\n- Nummer: {nr}\n- Status: `{abgelehnt}`\n\n## Grund\n\n{grund}"
+auftrag_abgelehnt = "Auftrag {nr} abgelehnt"
+angenommen = "Angenommen: {projekt} – {titel}"
+achtung_kam_noch_einmal_mit = "Achtung: {id} kam noch einmal mit anderem Inhalt an. Wird nicht ausgeführt."
+doppelte_auftrags_id = "Doppelte Auftrags-id"
+fuer_dieses_projekt_ist_nachfragen = "Für dieses Projekt ist 'nachfragen' eingestellt."
+das_profil_ist_in_diesem = "Das Profil {profil} ist in diesem Projekt nicht für den Automatikbetrieb erlaubt."
+mehr_als_fortsetzungen_in_folge = "Mehr als {max_fortsetzungen} Fortsetzungen in Folge."
+das_tageslimit_von_auftraegen_ist = "Das Tageslimit von {tageslimit} Aufträgen ist erreicht."
+pruefen_mit_werkbote_doctor = "Prüfen mit: werkbote doctor"
+ansehen_und_entscheiden_werkbote_ja = "Ansehen und entscheiden: werkbote ja {nr}"
+wartet_auf_dich = "Wartet auf dich: {projekt} – {titel}\n{grund}\n{hilfe}"
+auftrag_wartet_auf_dich = "Auftrag {nr} wartet auf dich"
+werkbote_wurde_beendet = "Werkbote wurde beendet."
+mit_werkbote_stopp_angehalten = "Mit 'werkbote stopp' angehalten."
+bericht = "# Bericht: {id}"
+nummer_auftrag_status_projekt_profil = "- Nummer: {nr}\n- Auftrag: `{id}`\n- Status: `{status}`\n- Projekt: {projekt}\n- Profil: {profil}\n- Dauer: {dauer} min {dauer2} s\n- Branch (nur lokal): `{branch}`"
+diese_id_kommt_mit_verschiedenen = "Diese id kommt mit verschiedenen Inhalten vor. Bitte einen neuen Auftrag mit neuer id schreiben."
+das_projekt_ist_nicht_freigegeben = "Das Projekt ist nicht freigegeben. Gültige Namen stehen in projekte.json."
+unbekanntes_profil_moeglich = "Unbekanntes Profil. Möglich: {profile}."
+der_projektordner_ist_auf_diesem = "Der Projektordner ist auf diesem Rechner gerade nicht vorhanden."
+der_auftrag_in_fortsetzung_von = "Der Auftrag in fortsetzung_von wurde hier nie ausgeführt."
+der_auftrag_in_fortsetzung_von_2 = "Der Auftrag in fortsetzung_von gehört zu einem anderen Projekt."
+die_freigabe_wurde_lokal_verweigert = "Die Freigabe wurde lokal verweigert."
+die_sandbox_steht_nicht_zur = "Die Sandbox steht nicht zur Verfügung ({fehlt}). Das Profil {profil} ist gesperrt."
+anthropic_api_key_ist_gesetzt = "ANTHROPIC_API_KEY ist gesetzt. Dieser Lauf kann API-Kosten verursachen."
+moegliche_api_kosten = "Mögliche API-Kosten"
+das_claude_kontingent_ist_aufgebraucht = "Das Claude-Kontingent ist aufgebraucht. Es geht von allein weiter ab {kontingent_bis} (Ortszeit des PCs: {kontingent_bis2})."
+das_claude_kontingent_ist_aufgebraucht_2 = "Das Claude-Kontingent ist aufgebraucht. Eine Uhrzeit ist nicht bekannt. Weiter mit: werkbote ja {nr}"
+gekuerzt = "gekürzt"
+werkbote_wurde_waehrend_des_auftrags = "Werkbote wurde während des Auftrags beendet."
+wurde_schon_frueher_bearbeitet = "Wurde schon früher bearbeitet."
+der_gespeicherte_auftragstext_fehlt_oder = "Der gespeicherte Auftragstext fehlt oder wurde verändert."
+das_claude_konto_dieses_auftrags = "Das Claude-Konto dieses Auftrags ist hier nicht mehr eingerichtet."
+geht_weiter = "(geht weiter)"
+im_projektordner_gibt_es_aenderungen = "Im Projektordner gibt es Änderungen ohne Commit. Sie sind in diesem Lauf nicht enthalten."
+zusammenfassung_von_claude_code = "Zusammenfassung von Claude Code"
+rueckfragen = "Rückfragen"
+geaenderte_dateien = "Geänderte Dateien"
+aenderungen_ansehen_und_uebernehmen_werkbote = "Änderungen ansehen und übernehmen: werkbote nimm {nr}"
+warnung = "WARNUNG:"
+grund = "Grund"
+verweigerte_aktionen = "Verweigerte Aktionen"
+angehalten_weiter_mit_werkbote_weiter = "Angehalten. Weiter mit: werkbote weiter"
+es_geht_weiter = "Es geht weiter."
+hinweis = "Hinweis:"
+hinweise = "Hinweise"
+einstellungen_fehlerhaft_neue_auftraege_bleiben = "Einstellungen fehlerhaft, neue Aufträge bleiben liegen: {fehler}"
+briefkasten_nicht_erreichbar_neuer_versuch = "Briefkasten nicht erreichbar, neuer Versuch in {warten} Sekunden. ({fehler})"
+hilft_das_nicht_weiter_werkbote = "{text}\nHilft das nicht weiter: werkbote doctor"
+willkommen_bei_werkbote_die_einrichtung = "Willkommen bei Werkbote. Die Einrichtung hat drei Schritte."
+schritt_von_der_briefkasten_ein = "Schritt 1 von 3: Der Briefkasten, ein PRIVATES Git-Repo. Anlegen kannst du es auf https://github.com/new"
+adresse_z_b_https_github = "Adresse, z. B. https://github.com/name/werkbote-post"
+schritt_von_claude_code = "Schritt 2 von 3: Claude Code"
+gefunden = "Gefunden: {claude}"
+schritt_von_verbindung_testen_und = "Schritt 3 von 3: Verbindung testen und Anleitung ablegen"
+fertig_einstellungen = "Fertig. Einstellungen: {konfig_datei}"
+so_geht_es_weiter_in = "So geht es weiter:\n  1. In deinen Projektordner wechseln, dann: werkbote projekt add\n  2. werkbote\n  3. Claude im Web sagen: Lies ANLEITUNG_FUER_CLAUDE.md im Repo und arbeite damit."
+kurzer_name_fuer_dieses_projekt = "Kurzer Name für dieses Projekt"
+beschreibung_in_einem_satz_sieht = "Beschreibung in einem Satz (sieht Claude im Web)"
+welche_test_und_build_befehle = "Welche Test- und Build-Befehle darf Claude Code im Profil 'bauen' starten? Einer pro Zeile.\nEnter nimmt den Vorschlag in Klammern. Ohne Vorschlag beendet Enter die Liste, ebenso ein Minus (-).\nSie laufen in einer Sandbox: kein Internet, Schreiben nur im Arbeitsordner des Auftrags."
+wie_sollen_auftraege_fuer_dieses = "Wie sollen Aufträge für dieses Projekt starten?\n\n  nachfragen   Du siehst jeden Auftrag und stimmst einzeln zu.\n  automatisch  Aufträge starten sofort, ohne dass du sie siehst.\n\nDas Risiko bei automatisch: Wer in deinen Briefkasten schreiben kann, kann hier Arbeit auslösen. Das gilt auch, wenn\nClaude im Web durch einen fremden Text getäuscht wird. Claude Code kann dann Dateien im Arbeitsordner ändern, deine\nBefehle starten und Inhalte des Projekts in den Bericht schreiben. In deinen normalen Projektordner kommt nichts,\nbevor du 'werkbote nimm' bestätigst. Prüfe dort den Diff."
+gespeichert_hoechstens_auftraege_pro_tag = "Gespeichert: {name} ({art}, höchstens {tageslimit} Aufträge pro Tag)"
+nutzt_ab_dem_naechsten_auftrag = "{name} nutzt ab dem nächsten Auftrag: {standardmodell}"
+nutzt_fuer_neue_auftraege_das = "{name} nutzt für neue Aufträge das Konto: {standard}. Fortsetzungen bleiben beim Konto des ersten Auftrags."
+gleichzeitig_insgesamt_hoechstens_gleichzeitig_in = "{name}: {gleichzeitig} gleichzeitig, insgesamt höchstens {gleichzeitig2} (gleichzeitig = … in {konfig_datei})"
+konto_ist_eingerichtet_einem_projekt = "Konto {name} ist eingerichtet. Einem Projekt zuordnen mit: werkbote projekt konto <projekt> {name}"
+das_passt_auf_mehrere_auftraege = "Das passt auf mehrere Aufträge."
+welche_nummer_enter_bricht_ab = "Welche Nummer? Enter bricht ab"
+nichts_geaendert = "Nichts geändert."
+mehrere_auftraege = "Mehrere Aufträge, {was}:"
+gerade_eben = "gerade eben"
+ist_angehalten = "ist angehalten"
+laeuft_gerade = "Läuft gerade"
+wartet_auf_dich_2 = "Wartet auf dich"
+wartet_auf_kontingent = "Wartet auf Kontingent"
+in_der_warteschlange = "In der Warteschlange"
+fertig_aenderungen_noch_nicht_uebernommen = "Fertig, Änderungen noch nicht übernommen"
+zuletzt_beendet = "Zuletzt beendet"
+auftrag_projekt_profil_titel_id = "{wert}\nAuftrag {nr}\nProjekt: {projekt} ({pfad})\nProfil:  {profil}\nTitel:   {titel}\nid:      {id}"
+werkbote_laeuft_gerade_nicht_starten = "Werkbote läuft gerade nicht. Starten mit: werkbote"
+der_sich_stoppen_laesst = "der sich stoppen lässt"
+auftrag_wird_gestoppt_die_anderen = "Auftrag {nr} wird gestoppt. Die anderen laufen weiter.{wann}"
+werkbote_nimmt_wieder_auftraege_an = "Werkbote nimmt wieder Aufträge an. Abgebrochene Aufträge starten nicht von allein neu.{wann}"
+der_einen_bericht_hat = "der einen Bericht hat"
+der_auf_dich_wartet = "der auf dich wartet"
+auftrag_ist_freigegeben = "Auftrag {nr} ist freigegeben.{wann}"
+auftrag_wird_nicht_ausgefuehrt = "Auftrag {nr} wird nicht ausgeführt.{wann}"
+der_neue_aenderungen_hat = "der neue Änderungen hat"
+uebernommen = "Übernommen."
+der_sich_als_sitzung_oeffnen = "der sich als Sitzung öffnen lässt"
+sprache = "Sprache: {aktiv}"
+claude_code_noetig_oder_neuer = "Claude Code {text} (nötig: 2.1.259 oder neuer)"
+github_ist_gerade_nicht_erreichbar = "GitHub ist gerade nicht erreichbar. Prüfe deine Internetverbindung und versuche es noch einmal."
+die_anmeldung_bei_github_klappt = "Die Anmeldung bei GitHub klappt nicht. Melde dich neu an mit: gh auth login"
+das_repo_wurde_nicht_gefunden = "Das Repo wurde nicht gefunden. Prüfe die Adresse mit: werkbote init"
+git_kennt_deinen_namen_noch = "Git kennt deinen Namen noch nicht. Setze ihn mit: git config --global user.name \"Dein Name\" und git config --global user.email \"deine@adresse\""
+dieser_ordner_ist_kein_git = "Dieser Ordner ist kein Git-Repo mehr. Prüfen mit: werkbote doctor"
+genaue_meldung = "{erklaerung}\n(Genaue Meldung: {text})"
+der_briefkasten_ist_oeffentlich_jeder = "Der Briefkasten ist ÖFFENTLICH. Jeder könnte deine Berichte lesen. Stelle das Repo auf privat und starte neu."
+ohne_adresse_geht_es_nicht = "Ohne Adresse geht es nicht weiter."
+in_der_adresse_steht_ein = "In der Adresse steht ein Passwort oder Token. Bitte ohne Zugangsdaten eingeben."
+geprueft_das_repo_ist_privat = "Geprüft: Das Repo ist privat."
+claude_code_wurde_nicht_gefunden = "Claude Code wurde nicht gefunden. Anleitung: https://code.claude.com/docs"
+das_repo_hat_noch_keinen = "Das Repo hat noch keinen Commit. Aufgenommen würden {dateien} Dateien:"
+erster_stand = "Erster Stand"
+ist_kein_ordner = "{pfad} ist kein Ordner."
+bitte_einen_einzelnen_projektordner_angeben = "Bitte einen einzelnen Projektordner angeben, nicht das ganze Home-Verzeichnis."
+der_name_darf_nur_kleinbuchstaben = "Der Name darf nur Kleinbuchstaben, Ziffern und Bindestriche enthalten."
+mit_welchem_claude_konto_soll = "Mit welchem Claude-Konto soll dieses Projekt immer arbeiten?"
+noch_keine_projekte_in_den = "Noch keine Projekte. In den Projektordner wechseln, dann: werkbote projekt add"
+konto_modell_gleichzeitig_pro_tag = "Konto: {standard} | Modell: {standard2} | gleichzeitig: {gleichzeitig} | pro Tag: {tageslimit}"
+das_projekt_gibt_es_nicht = "Das Projekt {name} gibt es nicht. Übersicht: werkbote projekt liste"
+aendern_mit_werkbote_projekt_modell = "{name}: {standard}\nÄndern mit: werkbote projekt modell {name} opus (oder: {standard2})"
+so_heisst_kein_modell_beispiele = "So heißt kein Modell. Beispiele: opus, sonnet, haiku oder eine vollständige Modell-ID."
+das_konto_gibt_es_nicht = "Das Konto {wert} gibt es nicht. Einrichten mit: werkbote konto add {wert}"
+aendern_mit_werkbote_projekt_konto = "{name}: {standard}\nÄndern mit: werkbote projekt konto {name} <konto>"
+der_name_darf_nur_kleinbuchstaben_2 = "Der Name darf nur Kleinbuchstaben, Ziffern und Bindestriche enthalten und nicht '{standard}' heißen."
+das_konto_gibt_es_schon = "Das Konto {name} gibt es schon: {ordner}"
+dieses_konto_ist_schon_angemeldet = "Dieses Konto ist schon angemeldet."
+jetzt_startet_die_normale_anmeldung = "Jetzt startet die normale Anmeldung von Claude Code. Achte darauf, im Browser das richtige Konto zu wählen.\nWerkbote sieht und speichert deine Anmeldedaten nicht."
+angemeldet = "angemeldet"
+nicht_angemeldet = "NICHT angemeldet"
+keine_2 = "keine"
+ordner_projekte = "{name}: {lage}\n  Ordner: {claude}\n  Projekte: {liste}"
+den_auftrag_gibt_es_hier = "Den Auftrag {angabe} gibt es hier nicht. Alle Aufträge: werkbote status"
+bitte_die_nummer_mit_angeben = "Bitte die Nummer mit angeben."
+gerade_gibt_es_keinen_auftrag = "Gerade gibt es keinen Auftrag, {was}. Übersicht: werkbote"
+seit_min = "seit {minuten} min"
+seit_stunden = "seit {minuten} Stunden"
+laeuft = "läuft"
+laeuft_nicht = "läuft NICHT"
+ziffer_eingeben_enter_beendet = "Ziffer eingeben, Enter beendet"
+setzt_fort = "Setzt fort: {fortsetzung_von}"
+freigabe_noetig = "Freigabe nötig: {grund}"
+werkbote_laeuft_schon_zusehen_mit = "Werkbote läuft schon. Zusehen mit: werkbote start"
+werkbote_beendet = "Werkbote beendet."
+alles_angehalten_laufende_auftraege_werden = "Alles angehalten. Laufende Aufträge werden abgebrochen, neue nicht angenommen. Weiter mit: werkbote weiter"
+der_dienst_liess_sich_nicht = "Der Dienst ließ sich nicht umschalten: {fehler}"
+der_dienst_laeuft_und_startet = "Der Dienst läuft und startet künftig bei der Anmeldung. Ausschalten mit: werkbote dienst aus"
+der_dienst_ist_aus = "Der Dienst ist aus."
+noch_keine_auftraege = "Noch keine Aufträge."
+auftrag_macht_weiter_mit_demselben = "Auftrag {nr} macht weiter, mit demselben Konto.{wann}"
+eine_freigabe_hilft_hier_nicht = "{grund}\nEine Freigabe hilft hier nicht. Prüfen mit: werkbote doctor"
+der_auftragstext_ist_noch_nicht = "Der Auftragstext ist noch nicht hier. Starte Werkbote und versuche es dann noch einmal."
+das_projekt_ist_nicht_mehr = "Das Projekt ist nicht mehr freigegeben. Freigeben mit: werkbote projekt add"
+diesen_auftrag_ausfuehren = "Diesen Auftrag ausführen?"
+nichts_entschieden_ablehnen_mit_werkbote = "Nichts entschieden. Ablehnen mit: werkbote nein {nr}"
+auf_diesem_branch_arbeitet_gerade = "Auf diesem Branch arbeitet gerade ein Auftrag. Warte, bis er fertig ist, oder stoppe ihn mit: werkbote stopp <nr>"
+der_arbeitsordner_wird_gerade_benutzt = "Der Arbeitsordner wird gerade benutzt, zum Beispiel von 'werkbote rein' in einem anderen Fenster."
+das_projekt_ist_nicht_mehr_2 = "Das Projekt ist nicht mehr eingetragen. Eintragen mit: werkbote projekt add"
+im_projekt_ist_kein_branch = "Im Projekt ist kein Branch aktiv. Wechsle zuerst auf deinen Branch, z. B. mit: git switch main"
+keine_aenderungen_die_nicht_schon = "Keine Änderungen, die nicht schon übernommen sind."
+wird_nicht_mehr_angeboten_uebernehmen = "Wird nicht mehr angeboten. Übernehmen geht weiter mit: werkbote nimm {nr}"
+zu_auftrag_gibt_es_keine = "Zu Auftrag {nr} gibt es keine Sitzung."
+das_konto_dieses_auftrags_ist = "Das Konto {konto} dieses Auftrags ist nicht mehr eingerichtet. Einrichten mit: werkbote konto add {konto}"
+du_oeffnest_auftrag_als_normale = "Du öffnest Auftrag {nr} als normale Claude-Code-Sitzung.\nOrdner: {ordner}\nKonto:  {standard}\n\nDiese Schutzregeln von Werkbote gelten darin NICHT:\n  - Keine Sandbox: Befehle haben Internet und können überall schreiben, wo du es darfst.\n  - Keine feste Befehlsliste: Claude Code fragt dich selbst nach Erlaubnis. Lies genau, was du erlaubst.\n  - Deine MCP-Server sowie Hooks und Einstellungen aus dem Projekt sind wieder aktiv.\n  - Kein Zeitlimit, kein Tageslimit, kein Bericht an Claude im Web."
+sprache_eingestellt_aendern_mit_werkbote = "Sprache: {aktiv} (eingestellt: {eingestellt})\nÄndern mit: werkbote sprache {moeglich}"
+die_sprache_gibt_es_nicht_2 = "Die Sprache {wert} gibt es nicht. Möglich: {moeglich}"
+git_fehlt = "Git fehlt"
+einstellungen = "Einstellungen: {konfig_datei}"
+claude_code_ist_angemeldet = "Claude Code ist angemeldet"
+claude_code_ist_nicht_angemeldet = "Claude Code ist noch nicht angemeldet. Starte einmal 'claude' und melde dich an, sonst schlagen Aufträge fehl."
+kein_api_key_gesetzt_es = "Kein API-Key gesetzt, es zählt das Abo"
+sandbox_profile_mit_befehlen_sind = "Sandbox: {fehlt}. Profile mit Befehlen sind gesperrt."
+sandbox_startet = "Sandbox startet"
+ob_der_briefkasten_privat_ist = "Ob der Briefkasten privat ist, lässt sich nicht prüfen"
+briefkasten_ist_lesbar_und_der = "Briefkasten ist lesbar und der Push-Zugang antwortet"
+noch_kein_projekt_freigegeben_werkbote = "Noch kein Projekt freigegeben: werkbote projekt add"
+alles_in_ordnung = "Alles in Ordnung."
+bitte_die_punkte_mit_beheben = "Bitte die Punkte mit ✗ beheben."
+das_habe_ich_nicht_verstanden = "Das habe ich nicht verstanden: werkbote {argv}\nAlle Befehle: werkbote hilfe"
+ich_kann_nicht_pruefen_ob = "Ich kann nicht prüfen, ob dieses Repo privat ist. Bist du sicher, dass es privat ist?"
+bitte_erst_sicherstellen_dass_das = "Bitte erst sicherstellen, dass das Repo privat ist."
+im_postausgang_liegen_noch_dateien = "Im Postausgang {ausgang} liegen noch Dateien für den alten Briefkasten. Bitte erst sichern oder wegräumen."
+ist_noch_kein_git_repo = "{pfad} ist noch kein Git-Repo. Soll ich eins anlegen?"
+ohne_git_repo_kann_werkbote = "Ohne Git-Repo kann Werkbote dort nicht arbeiten."
+diesen_ersten_commit_anlegen_pruefe = "Diesen ersten Commit anlegen? Prüfe, ob Geheimnisse dabei sind"
+lege_erst_selbst_einen_commit = "Lege erst selbst einen Commit an, dann noch einmal: werkbote projekt add"
+gibt_es_schon_ueberschreiben = "{name} gibt es schon ({pfad}). Überschreiben?"
+befehl = "Befehl {befehle}"
+welche_profile_duerfen_automatisch_laufen = "Welche Profile dürfen automatisch laufen"
+kein_gueltiges_profil_genannt_deshalb = "Kein gültiges Profil genannt, deshalb gilt: nachfragen."
+konto = "Konto ({konten})"
+die_projektliste_ist_noch_nicht = "Die Projektliste ist noch nicht im Briefkasten, das holt Werkbote nach. {einfach}"
+befehle = "Befehle: {befehle}"
+bitte_eine_zahl_von_bis = "Bitte eine Zahl von 1 bis 10 angeben."
+den_ordner_gibt_es_nicht = "Den Ordner {ordner} gibt es nicht."
+dieser_ordner_gehoert_schon_zu = "Dieser Ordner gehört schon zu einem anderen Konto."
+in_gibt_es_schon_ein = "In {da} gibt es schon ein angemeldetes Claude-Konto. Soll '{name}' dieses Konto sein?"
+die_anmeldung_wurde_nicht_abgeschlossen = "Die Anmeldung wurde nicht abgeschlossen. Noch einmal versuchen mit: werkbote konto add {name}"
+als_dienst = "(als Dienst)"
+werkbote_ist_noch_nicht_eingerichtet_2 = "Werkbote ist noch nicht eingerichtet. Starte in einem Terminal: werkbote"
+alle_befehle_werkbote_hilfe = "Alle Befehle: werkbote hilfe"
+diese_ziffer_gibt_es_nicht = "Diese Ziffer gibt es nicht."
+hinweis_im_projektordner_gibt_es = "HINWEIS: Im Projektordner gibt es Änderungen ohne Commit. Der Auftrag sieht sie nicht."
+es_gibt_noch_keine_ausgabe = "Es gibt noch keine Ausgabe."
+werkbote_laeuft_gerade_in_einem = "Werkbote läuft gerade in einem anderen Fenster. Beende es dort zuerst mit Strg+C."
+tipp_bitte_claude_im_web = "Tipp: Bitte Claude im Web um einen neuen Auftrag auf dem aktuellen Stand, oder sieh selbst nach mit: werkbote rein {nr}"
+achtung_diese_dateien_koennen_spaeter = "ACHTUNG: Diese Dateien können später von allein Programme starten. Sieh sie dir genau an:\n"
+auftrag_in_uebernehmen = "Auftrag {nr} in '{ziel}' übernehmen? ({ja}/{nein}/{ausblenden})"
+das_uebernehmen_ging_nicht_dein = "Das Übernehmen ging nicht, dein Projekt ist unverändert."
+der_arbeitsordner_bleibt_liegen = "Der Arbeitsordner bleibt liegen: {ordner}"
+sitzung_oeffnen = "Sitzung öffnen?"
+es_gibt_neue_aenderungen_fuer = "Es gibt neue Änderungen. Für 'werkbote nimm' sichern?"
+briefkasten = "Briefkasten: {fehler}"
+konto_ist_angemeldet = "Konto {name} ist angemeldet"
+konto_ist_nicht_angemeldet_anmelden = "Konto {name} ist nicht angemeldet. Anmelden mit: CLAUDE_CONFIG_DIR={ordner} claude auth login"
+projekt = "Projekt {name}: {betrieb}"
+abgebrochen = "Abgebrochen."
+das_git_repo_beginnt_in = "Das Git-Repo beginnt in {wurzel}. Dieses ganze Repo freigeben?"
+weiter_ab = "weiter ab {kontingent_bis}"
+weiter_mit_werkbote_ja = "weiter mit: werkbote ja {nr}"
+gib_zuerst_ein_projekt_frei = "Gib zuerst ein Projekt frei."
+auftrag_ansehen_und_freigeben = "Auftrag ansehen und freigeben"
+auftrag_ablehnen = "Auftrag ablehnen"
+aenderungen_uebernehmen = "Änderungen übernehmen"
+wieder_auftraege_annehmen = "Wieder Aufträge annehmen"
+werkbote_jetzt_in_diesem_fenster = "Werkbote jetzt in diesem Fenster starten"
+werkbote_dauerhaft_als_dienst_einschalten = "Werkbote dauerhaft als Dienst einschalten"
+live_zusehen = "Live zusehen"
+einen_auftrag_stoppen = "Einen Auftrag stoppen"
+alles_anhalten = "Alles anhalten"
+bericht_lesen = "Bericht lesen"
+diesen_ordner_als_projekt_freigeben = "Diesen Ordner als Projekt freigeben"
+werkbote_ist_angehalten_weiter_mit = "Werkbote ist angehalten. Weiter mit: werkbote weiter"
+angehalten = "ANGEHALTEN"
+die_aenderungen_von_auftrag_passen = "Die Änderungen von Auftrag {nr} passen nicht zu deinem jetzigen Stand. Dein Projekt ist unverändert.\nBetroffene Dateien:"
+speichere_sie_zuerst_mit_einem = "Speichere sie zuerst mit einem Commit, dann noch einmal: werkbote nimm {nr}"
+gesichert_uebernehmen_mit_werkbote_nimm = "Gesichert. Übernehmen mit: werkbote nimm {nr}"
+die_aenderungen_liegen_weiter_in = "Die Änderungen liegen weiter in {ordner}"
+briefkasten_ist_privat = "Briefkasten ist privat"
+briefkasten_ist_oeffentlich = "Briefkasten ist ÖFFENTLICH"
+projekt_2 = "Projekt {name}: {fehler}"
+du_hast_in_denselben_dateien = "Du hast in denselben Dateien Änderungen ohne Commit. Dein Projekt ist unverändert.\nBetroffene Dateien:"
+
+lesbar_verboten = "{ort} lässt sich nicht freigeben. Der Ort enthält Zugangsdaten, liegt in so einem Ort oder ist zu weit gefasst. Gib einen genaueren Ordner an, ohne Platzhalter."
+projekt_lesbar_verboten = "Projekt {name}: {ort} darf nicht lesbar sein. Der Ort enthält Zugangsdaten, liegt in so einem Ort oder ist zu weit gefasst."
+projekt_variable_verboten = "Projekt {name}: Die Umgebungsvariable {variable} lässt sich nicht freigeben."
+zustand_beschaedigt = "Die gespeicherten Daten dieses Auftrags waren beschädigt. Er startet nicht noch einmal."
+dateien_beschaedigt = "Beschädigte Dateien beiseitegelegt: {dateien}. Sie liegen in {ordner}. Betroffene Aufträge starten nicht noch einmal."
+unerwarteter_fehler_weiter = "Unerwarteter Fehler: {fehler}. Werkbote läuft weiter und versucht es wieder."
+ergebnis_nicht_gespeichert = "Das Ergebnis ließ sich nicht speichern, zum Beispiel weil die Festplatte voll war."
+freigabe_unlesbar = "Deine gespeicherte Entscheidung ist beschädigt. Bitte entscheide noch einmal."
+briefkasten_wurde_oeffentlich = "Der Briefkasten ist jetzt ÖFFENTLICH. Werkbote lädt nichts mehr hoch und nimmt keine Aufträge mehr an. Stelle das Repo auf GitHub wieder auf privat, dann geht es von allein weiter."
+briefkasten_wieder_privat = "Der Briefkasten ist wieder privat. Es geht weiter."
+nimm_unfertig = "ACHTUNG: Auftrag {nr} ist nicht sauber fertig geworden. Status: {status}. Die Änderungen sind vielleicht unvollständig oder ungetestet."
+api_key_freigegeben = "ANTHROPIC_API_KEY ist freigegeben für: {projekte}. API-Kosten möglich"
+lesbar_freigeben = "{programm} liegt an einem Ort, der für Befehle gesperrt ist. Darf dieses Projekt {ort} lesen? Bei Nein findet ein Befehl das Programm dort nicht."
+projekt_lesbar = "{name}: zusätzlich lesbar: {orte}\nÄndern mit: werkbote projekt lesbar {name} <ordner> (noch einmal angeben entfernt ihn)"
+projekt_noch_auftraege = "Projekt {name} hat noch laufende oder wartende Aufträge. Warte, bis sie fertig sind, oder stoppe sie mit: werkbote stopp <nr>"
+projekt_nicht_uebernommen = "Diese Aufträge in {name} haben Änderungen, die noch nicht übernommen sind. Sie bleiben als Branches im Projekt, aber 'werkbote nimm' geht danach nicht mehr:"
+projekt_trotzdem_weg = "Das Projekt trotzdem aus Werkbote nehmen?"
+projekt_ist_weg = "{name} ist nicht mehr in Werkbote. Der Projektordner ist unberührt: {pfad}"
+konto_unbekannt = "Das Konto {name} gibt es nicht. Übersicht: werkbote konto liste"
+konto_noch_benutzt = "Das Konto {name} wird noch benutzt von: {projekte}. Ordne zuerst ein anderes zu mit: werkbote projekt konto <projekt> <konto>"
+konto_noch_auftraege = "Mit dem Konto {name} warten oder laufen noch Aufträge. Übersicht: werkbote"
+konto_ist_weg = "Das Konto {name} ist nicht mehr in Werkbote. Anmeldung und Ordner sind unberührt: {ordner}\nFrühere Aufträge dieses Kontos lassen sich nicht mehr fortsetzen, bis du es wieder einrichtest."
+nicht_aufgeraeumt = "{id} wurde nicht aufgeräumt: {grund}"
+auftrag_wird_noch_gebraucht = "Ein anderer Auftrag baut noch darauf auf."
+aenderungen_seit_bestaetigung = "Seit deiner Antwort hat sich etwas geändert."
+projekt_nicht_gefunden_bleibt = "Der Projektordner ist nicht da. Der Arbeitsordner bleibt liegen: {ordner}"
+tage_ungueltig = "Bitte eine Zahl angeben, z. B. werkbote aufraeumen 30 für alles, was älter als 30 Tage ist."
+nichts_aufzuraeumen = "Es gibt nichts aufzuräumen."
+aufraeumen_sauber = "Beendet, alles Nötige ist übernommen oder es gab keine Änderungen:"
+aufraeumen_offen = "Beendet, aber mit Änderungen, die noch NICHT übernommen sind:"
+aufraeumen_was = "Gelöscht werden Arbeitsordner, Branch, Protokolle und Berichte dieser Aufträge. Deine Projektordner bleiben unberührt.\nNummern werden nicht neu vergeben, und gelöschte Aufträge starten nie wieder."
+aufraeumen_frage = "Diese {anzahl} Aufträge ohne offene Änderungen aufräumen?"
+aufraeumen_frage_offen = "NICHT ÜBERNOMMEN: {auftrag}\nDiese Änderungen endgültig löschen?"
+aufraeumen_frage_briefkasten = "Auch die Dateien dieser Aufträge im Briefkasten löschen? In der Git-Historie dort bleiben sie erhalten."
+aufgeraeumt = "Aufgeräumt: {anzahl} Aufträge."
+nicht_alles_aufgeraeumt = "Nicht aufgeräumt:"
+aufraeumen = "Alte Aufträge aufräumen"
+auftrag_aufgeraeumt = "Auftrag {angabe} wurde schon aufgeräumt."
+
+projektordner_freigeben = "Einen Projektordner freigeben"
+welcher_projektordner = "Pfad des Projektordners, z. B. ~/mein-spiel"
+
+lauf_nicht_angemeldet = "Claude Code ist nicht angemeldet. Was zu tun ist, zeigt: werkbote doctor"
+
+# --- Hilfe ---
+hilfe = """
+Du brauchst nur ein Wort: werkbote
+
+  werkbote              Übersicht und Menü
+  werkbote ja [nr]      wartenden Auftrag ansehen und freigeben
+  werkbote nein [nr]    wartenden Auftrag ablehnen
+  werkbote nimm [nr]    Änderungen ansehen und übernehmen
+  werkbote stopp [nr]   einen Auftrag abbrechen, ohne Nummer alles anhalten
+  werkbote weiter       wieder Aufträge annehmen
+  werkbote rein [nr]    beendeten Auftrag als normale Claude-Code-Sitzung öffnen
+  werkbote hilfe        diese Hilfe; seltene Befehle zeigt: werkbote hilfe alles
+
+Ohne Nummer nimmt Werkbote den einzigen passenden Auftrag oder lässt dich wählen."""
+hilfe_alles = """
+Seltene Befehle:
+
+  werkbote start                          in diesem Fenster laufen lassen oder live zusehen
+  werkbote einmal                         einmal abholen, abarbeiten, beenden
+  werkbote dienst an|aus                  bei der Anmeldung automatisch starten
+  werkbote status                         Liste der letzten Aufträge
+  werkbote zeig [nr]                      Bericht lesen
+  werkbote doctor                         prüft, ob alles bereit ist
+  werkbote init                           Einrichtung wiederholen
+  werkbote sprache de|en|auto             Sprache festlegen
+  werkbote projekt add [ordner]           Projekt freigeben oder ändern
+  werkbote projekt liste
+  werkbote projekt modell <projekt> [x]   festes Claude-Modell, 'standard' hebt es auf
+  werkbote projekt konto <projekt> [x]    festes Claude-Konto
+  werkbote projekt gleichzeitig <projekt> [zahl]
+  werkbote konto add <name> [--ordner x]  weiteres Claude-Konto anmelden
+  werkbote projekt lesbar <projekt> [ordner]  Ordner im Home-Verzeichnis für Befehle lesbar machen
+  werkbote projekt weg <projekt>          aus Werkbote nehmen, der Ordner bleibt
+  werkbote konto liste
+  werkbote konto weg <name>               aus Werkbote nehmen, die Anmeldung bleibt
+  werkbote aufraeumen [tage]              beendete Aufträge nach Rückfrage löschen"""
+
+# --- Anleitung für Claude im Web, liegt im Briefkasten ---
+# @BRANCH@, @MUSTER@ und @KETTE@ füllt Werkbote aus. Dateinamen, Feldnamen und Statuswerte gehören zum Format.
+anleitung_datei = "ANLEITUNG_FUER_CLAUDE.md"
+anleitung = '''
+# Anleitung für Claude im Web
+
+Dieses private Repo ist ein Briefkasten. Du legst Aufträge hinein. Auf dem PC des Nutzers holt das Programm
+Werkbote sie ab, führt sie mit Claude Code aus und legt einen Bericht zurück.
+
+## Dein Ablauf
+
+1. Lies `projekte.json`. Dort stehen die erlaubten Projekte und Profile. Andere Namen werden abgelehnt.
+2. Schreibe einen Auftrag nach `auftraege/<id>.md` und pushe ihn auf `@BRANCH@`. Geht das nicht, nimm einen Branch,
+   der zu einem dieser Muster passt: @MUSTER@.
+3. Hole etwa jede Minute den neuesten Stand von `@BRANCH@` und lies `status/<id>.json`. Status und Berichte liegen
+   immer auf `@BRANCH@`, auch wenn dein Auftrag auf einem anderen Branch liegt.
+4. Ist der Auftrag zu Ende, lies `berichte/<id>.md`. Prüfe Zusammenfassung, Diff und verweigerte Aktionen.
+5. Fehlt noch etwas, schicke eine Fortsetzung. Höchstens @KETTE@ in Folge laufen ohne Freigabe.
+6. Ist das Ziel erreicht, fasse dem Nutzer das Ergebnis zusammen. Nenne den Befehl `werkbote nimm <nr>`, mit dem er
+   die Änderungen in sein Projekt übernimmt. Die Nummer steht als `nr` in der Statusdatei.
+
+**Antworte dem Nutzer immer in seiner Sprache,** egal in welcher Sprache diese Anleitung oder ein Bericht geschrieben ist.
+
+Rückfragen, die nur der Nutzer beantworten kann, stellst du ihm im Chat. Kannst du in deiner Sitzung nicht warten,
+sag das dem Nutzer und lies den Bericht, sobald er sich wieder meldet.
+
+## Format eines Auftrags
+
+Die Datei `auftraege/2026-12-31-001-startmenue.md`:
+
+```
++++
+id = "2026-12-31-001-startmenue"
+projekt = "mein-spiel"
+titel = "Startmenü einbauen"
+profil = "bauen"
+fortsetzung_von = ""
++++
+
+## Ziel
+Beim Start erscheint ein Menü mit den Punkten "Spielen" und "Beenden".
+
+## Vorgaben
+- Nutze die vorhandene Schriftart aus assets/.
+- Ändere nichts an der Spielphysik.
+
+## Fertig, wenn
+- das Menü mit Pfeiltasten und Eingabetaste bedienbar ist,
+- die vorhandenen Tests laufen.
+```
+
+- `id`: nur Kleinbuchstaben, Ziffern und Bindestriche, höchstens 80 Zeichen, gleich dem Dateinamen ohne `.md`.
+- Jede `id` nur einmal verwenden. Ändere einen abgeschickten Auftrag nicht, sondern schreibe einen neuen.
+- `profil`: `lesen` untersucht nur. `bauen` ändert Dateien und führt die lokal eingetragenen Testbefehle aus.
+  Der Nutzer kann weitere Profile angelegt haben, siehe `projekte.json`.
+- Nur diese fünf Felder sind erlaubt. Pfade, Befehle, Umgebungsvariablen oder Claude-Optionen im Kopf werden abgelehnt.
+- Schreibe den Auftragstext in der Sprache des Nutzers. Claude Code fasst in der Sprache des Auftrags zusammen.
+- Claude Code kennt euren Chat nicht. Schreibe alles Nötige in den Auftrag.
+
+## Fortsetzung
+
+Neuer Auftrag mit neuer `id`, gleichem `projekt` und `fortsetzung_von = "<id des vorigen Auftrags>"`. Claude Code
+arbeitet dann mit demselben Gesprächsverlauf und auf demselben Branch weiter. Ohne `fortsetzung_von` beginnt jeder
+Auftrag beim aktuellen Stand des Projekts und kennt nicht übernommene Änderungen nicht.
+
+## Mehrere Aufträge gleichzeitig
+
+Unabhängige Aufträge darfst du gleichzeitig schicken. Wie viele zusammen laufen, steht in `projekte.json`; der Rest
+wartet in der Warteschlange. Aufträge im selben Projekt kennen die Änderungen der anderen nicht. Schicke deshalb nur
+gleichzeitig, was verschiedene Dateien betrifft. Baut etwas aufeinander auf, nimm eine Fortsetzung. Sie wartet
+automatisch auf ihren Vorgänger, du kannst sie also auch vorab schicken.
+
+## Status
+
+| Status | Bedeutung | Was du tust |
+|---|---|---|
+| (keine Datei) | noch nicht abgeholt | warten; nach 5 Minuten den Nutzer fragen, ob Werkbote läuft |
+| `wartet_auf_freigabe` | der Nutzer muss lokal zustimmen | dem Nutzer sagen: `werkbote ja <nr>` |
+| `in_warteschlange` | angenommen, startet von allein | warten |
+| `laeuft` | Claude Code arbeitet | warten |
+| `wartet_auf_kontingent` | das Claude-Kontingent des Nutzers ist aufgebraucht | nichts Neues schicken; steht `kontingent_bis` (UTC) dabei, geht es dann von allein weiter, sonst dem Nutzer sagen: `werkbote ja <nr>` |
+| `fertig` | ohne Fehler beendet | Bericht prüfen |
+| `fehler` | fehlgeschlagen | Bericht lesen, Fortsetzung schicken oder den Nutzer fragen |
+| `abgelehnt` | Auftrag ungültig oder verweigert | Grund lesen, neuen Auftrag mit neuer `id` schreiben |
+| `unterbrochen` | abgebrochen, startet nicht von allein neu | den Nutzer fragen, dann eventuell Fortsetzung |
+
+Bei `laeuft` wird `aktualisiert` (UTC) etwa jede Minute erneuert. Ist der Wert älter als 5 Minuten, ist der PC
+wahrscheinlich aus oder offline. Steht in der Statusdatei ein `hinweis`, lies ihn.
+
+Die meisten Statusdateien enthalten `nr`. Das ist die kurze Nummer auf dem PC des Nutzers. Nenne ihm immer diese Nummer,
+nicht die lange `id`. Andere Befehle für ihn: `werkbote` zeigt die Übersicht, `werkbote stopp <nr>` bricht einen Auftrag ab.
+Alle Befehle gibt es auch auf Englisch.
+
+## Regeln
+
+- `aufgeraeumt.json` nennt Aufträge, die der Nutzer gelöscht hat. Verwende ihre `id` nicht noch einmal.
+- Du schreibst nur in `auftraege/`. Alles andere schreibt Werkbote.
+- Keine Passwörter, Tokens oder Schlüssel in Aufträge.
+- Dieses Repo muss privat bleiben.
+'''
